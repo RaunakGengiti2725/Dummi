@@ -1,0 +1,5 @@
+---
+description: ALWAYS DO THE BEST QUALITY CODE POSSIBLE
+globs: "**/*"
+alwaysApply: true
+---
